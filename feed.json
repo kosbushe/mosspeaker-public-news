@@ -1,6 +1,24 @@
 {
     "items": [
         {
+            "id": "gorkyparkmsk/14945",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Зимняя прогулка по набережным Парка Горького становится теплее, если добавить в свой маршрут эти локации ❄️",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/14945",
+            "published_at": "2026-11-28T12:03:27+00:00"
+        },
+        {
+            "id": "mos_speaker/41",
+            "type": "КЛУБ",
+            "title": "Для меня убеждённость спикера и основание его вывода требуют отдельной проверки.",
+            "source": "Московский спикер",
+            "channel": "mos_speaker",
+            "url": "https://t.me/mos_speaker/41",
+            "published_at": "2026-11-28T09:15:35+00:00"
+        },
+        {
             "id": "gorkyparkmsk/14942",
             "type": "ПАРК ГОРЬКОГО",
             "title": "Открытие катка в Парке Горького уже через неделю!",
@@ -71,19 +89,10 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/38",
             "published_at": "2026-11-22T16:10:45+00:00"
-        },
-        {
-            "id": "mos_speaker/37",
-            "type": "КЛУБ",
-            "title": "Для меня ясность речи во многом связана с порядком.",
-            "source": "Московский спикер",
-            "channel": "mos_speaker",
-            "url": "https://t.me/mos_speaker/37",
-            "published_at": "2026-11-21T09:15:37+00:00"
         }
     ],
-    "checked_at": "2026-11-28T03:35:16+00:00",
-    "updated_at": "2026-11-28T03:35:16+00:00",
+    "checked_at": "2026-11-28T12:28:00+00:00",
+    "updated_at": "2026-11-28T12:28:00+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
