@@ -1,6 +1,24 @@
 {
     "items": [
         {
+            "id": "gorkyparkmsk/14980",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Настроение пятницы: пересматривать архивные фотографии и готовиться к вечернему выходу на лед 😍",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/14980",
+            "published_at": "2026-12-04T07:01:01+00:00"
+        },
+        {
+            "id": "mos_speaker/44",
+            "type": "КЛУБ",
+            "title": "Я предлагаю готовить речь так, чтобы понимать её движение: с чего начинаю, что объясняю, к чему прихожу.",
+            "source": "Московский спикер",
+            "channel": "mos_speaker",
+            "url": "https://t.me/mos_speaker/44",
+            "published_at": "2026-12-03T15:39:35+00:00"
+        },
+        {
             "id": "gorkyparkmsk/14976",
             "type": "ПАРК ГОРЬКОГО",
             "title": "Как меняется мех зайца-русака, где охотится ястреб-перепелятник и зачем лосей кормят солью?",
@@ -71,19 +89,10 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/41",
             "published_at": "2026-11-28T09:15:35+00:00"
-        },
-        {
-            "id": "mos_speaker/40",
-            "type": "КЛУБ",
-            "title": "История в выступлении для меня ценна тем, что помогает увидеть мысль через событие.",
-            "source": "Московский спикер",
-            "channel": "mos_speaker",
-            "url": "https://t.me/mos_speaker/40",
-            "published_at": "2026-11-26T15:40:49+00:00"
         }
     ],
-    "checked_at": "2026-12-03T11:44:30+00:00",
-    "updated_at": "2026-12-03T11:44:30+00:00",
+    "checked_at": "2026-12-04T07:26:06+00:00",
+    "updated_at": "2026-12-04T07:26:06+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
@@ -98,5 +107,5 @@
     ],
     "refresh_interval_seconds": 1800,
     "collector_trigger": "schedule",
-    "collector_backend": "sites"
+    "collector_backend": "github_direct"
 }
