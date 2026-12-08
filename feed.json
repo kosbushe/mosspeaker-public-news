@@ -1,6 +1,15 @@
 {
     "items": [
         {
+            "id": "mos_speaker/47",
+            "type": "КЛУБ",
+            "title": "Я предлагаю смотреть запись с конкретным вопросом.",
+            "source": "Московский спикер",
+            "channel": "mos_speaker",
+            "url": "https://t.me/mos_speaker/47",
+            "published_at": "2026-12-08T07:19:35+00:00"
+        },
+        {
             "id": "gorkyparkmsk/15018",
             "type": "ПАРК ГОРЬКОГО",
             "title": "Помните, как вы впервые встали на коньки?",
@@ -71,19 +80,10 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/44",
             "published_at": "2026-12-03T15:39:35+00:00"
-        },
-        {
-            "id": "mos_speaker/43",
-            "type": "КЛУБ",
-            "title": "Мне важно, чтобы к концу речи у человека оставалась ясная мысль.",
-            "source": "Московский спикер",
-            "channel": "mos_speaker",
-            "url": "https://t.me/mos_speaker/43",
-            "published_at": "2026-12-01T07:20:35+00:00"
         }
     ],
-    "checked_at": "2026-12-07T23:52:34+00:00",
-    "updated_at": "2026-12-07T23:52:34+00:00",
+    "checked_at": "2026-12-08T08:41:27+00:00",
+    "updated_at": "2026-12-08T08:41:27+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
