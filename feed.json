@@ -1,6 +1,33 @@
 {
     "items": [
         {
+            "id": "mos_speaker/48",
+            "type": "КЛУБ",
+            "title": "В подготовке мне важно место для чужого вопроса.",
+            "source": "Московский спикер",
+            "channel": "mos_speaker",
+            "url": "https://t.me/mos_speaker/48",
+            "published_at": "2026-12-10T15:39:35+00:00"
+        },
+        {
+            "id": "gorkyparkmsk/15036",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Вам пришло сообщение от Сергея Бурунова ✍️",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15036",
+            "published_at": "2026-12-10T13:40:22+00:00"
+        },
+        {
+            "id": "gorkyparkmsk/15035",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Эти выходные обещают быть насыщенными: собрали для вас подборку событий 📌",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15035",
+            "published_at": "2026-12-10T13:10:25+00:00"
+        },
+        {
             "id": "gorkyparkmsk/15033",
             "type": "ПАРК ГОРЬКОГО",
             "title": "Открываем сезон новогодних сюрпризов от Парка Горького: вместе с блогером и телеведущей Виолеттой Чиковани припрятали два билета на «Театральный каток» 🎁",
@@ -37,15 +64,6 @@
             "published_at": "2026-12-08T14:04:32+00:00"
         },
         {
-            "id": "gorkyparkmsk/15019",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Такая разная, неоднозначная и интересная: архитектура 1990-х и 2000-х годов в Замоскворечье 👀",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15019",
-            "published_at": "2026-12-08T10:45:32+00:00"
-        },
-        {
             "id": "mos_speaker/47",
             "type": "КЛУБ",
             "title": "Я предлагаю смотреть запись с конкретным вопросом.",
@@ -53,15 +71,6 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/47",
             "published_at": "2026-12-08T07:19:35+00:00"
-        },
-        {
-            "id": "gorkyparkmsk/15018",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Помните, как вы впервые встали на коньки?",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15018",
-            "published_at": "2026-12-07T14:03:16+00:00"
         },
         {
             "id": "mos_speaker/46",
@@ -80,19 +89,10 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/45",
             "published_at": "2026-12-05T09:14:35+00:00"
-        },
-        {
-            "id": "mos_speaker/44",
-            "type": "КЛУБ",
-            "title": "Я предлагаю готовить речь так, чтобы понимать её движение: с чего начинаю, что объясняю, к чему прихожу.",
-            "source": "Московский спикер",
-            "channel": "mos_speaker",
-            "url": "https://t.me/mos_speaker/44",
-            "published_at": "2026-12-03T15:39:35+00:00"
         }
     ],
-    "checked_at": "2026-12-10T08:36:18+00:00",
-    "updated_at": "2026-12-10T08:36:18+00:00",
+    "checked_at": "2026-12-11T02:04:15+00:00",
+    "updated_at": "2026-12-11T02:04:15+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
