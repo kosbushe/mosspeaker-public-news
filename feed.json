@@ -1,6 +1,15 @@
 {
     "items": [
         {
+            "id": "mos_speaker/49",
+            "type": "КЛУБ",
+            "title": "Я за точность, особенно когда цифра или цитата поддерживает важный вывод.",
+            "source": "Московский спикер",
+            "channel": "mos_speaker",
+            "url": "https://t.me/mos_speaker/49",
+            "published_at": "2026-12-12T09:14:35+00:00"
+        },
+        {
             "id": "gorkyparkmsk/15042",
             "type": "ПАРК ГОРЬКОГО",
             "title": "Атмосферу «Театрального катка» теперь можно забрать с собой ✨",
@@ -80,19 +89,10 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/46",
             "published_at": "2026-12-06T16:09:35+00:00"
-        },
-        {
-            "id": "mos_speaker/45",
-            "type": "КЛУБ",
-            "title": "Для меня подготовка обязательно должна доходить до практики.",
-            "source": "Московский спикер",
-            "channel": "mos_speaker",
-            "url": "https://t.me/mos_speaker/45",
-            "published_at": "2026-12-05T09:14:35+00:00"
         }
     ],
-    "checked_at": "2026-12-11T18:22:45+00:00",
-    "updated_at": "2026-12-11T18:22:45+00:00",
+    "checked_at": "2026-12-12T09:47:11+00:00",
+    "updated_at": "2026-12-12T09:47:11+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
