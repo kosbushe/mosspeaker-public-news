@@ -1,6 +1,24 @@
 {
     "items": [
         {
+            "id": "gorkyparkmsk/15059",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Вечер понедельника: время планировать, чем заняться на этой неделе.",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15059",
+            "published_at": "2026-12-14T16:01:40+00:00"
+        },
+        {
+            "id": "gorkyparkmsk/15052",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Хотите забрать с собой подарок, связанный с парком?",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15052",
+            "published_at": "2026-12-14T09:03:04+00:00"
+        },
+        {
             "id": "mos_speaker/50",
             "type": "КЛУБ",
             "title": "Мне близок подход, при котором волнение учитывают в подготовке.",
@@ -55,15 +73,6 @@
             "published_at": "2026-12-11T14:02:03+00:00"
         },
         {
-            "id": "gorkyparkmsk/15038",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Включили режим «успеть до Нового года»: первая задача: отправить новогоднюю открытку прямо из Арки Главного входа 🎄",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15038",
-            "published_at": "2026-12-11T08:05:11+00:00"
-        },
-        {
             "id": "mos_speaker/48",
             "type": "КЛУБ",
             "title": "В подготовке мне важно место для чужого вопроса.",
@@ -71,15 +80,6 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/48",
             "published_at": "2026-12-10T15:39:35+00:00"
-        },
-        {
-            "id": "gorkyparkmsk/15036",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Вам пришло сообщение от Сергея Бурунова ✍️",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15036",
-            "published_at": "2026-12-10T13:40:22+00:00"
         },
         {
             "id": "mos_speaker/47",
@@ -91,8 +91,8 @@
             "published_at": "2026-12-08T07:19:35+00:00"
         }
     ],
-    "checked_at": "2026-12-14T05:44:38+00:00",
-    "updated_at": "2026-12-14T05:44:38+00:00",
+    "checked_at": "2026-12-14T23:33:49+00:00",
+    "updated_at": "2026-12-14T23:33:49+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
