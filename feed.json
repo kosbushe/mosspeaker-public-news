@@ -1,40 +1,22 @@
 {
     "items": [
         {
-            "id": "gorkyparkmsk/15065",
+            "id": "gorkyparkmsk/15087",
             "type": "ПАРК ГОРЬКОГО",
-            "title": "Создадим образ для красивого выхода на «Театральный каток» 🎭",
+            "title": "Новогодние елки в Зеленой Школе: такое волшебство точно запомнится!",
             "source": "Парк Горького",
             "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15065",
-            "published_at": "2026-12-15T15:33:18+00:00"
+            "url": "https://t.me/gorkyparkmsk/15087",
+            "published_at": "2026-12-16T16:01:07+00:00"
         },
         {
-            "id": "gorkyparkmsk/15064",
+            "id": "gorkyparkmsk/15068",
             "type": "ПАРК ГОРЬКОГО",
-            "title": "Мы к вам: с лучшим подарком: вместе с нашими друзьями разыгрываем 3 парных билета на каток в Парке Горького!",
+            "title": "Новогоднее настроение: в каждом уголке Парка Горького и Музеона 🎁",
             "source": "Парк Горького",
             "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15064",
-            "published_at": "2026-12-15T14:00:09+00:00"
-        },
-        {
-            "id": "gorkyparkmsk/15063",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Не знаем, к чему готовятся эти спортсмены, но они точно готовы ⛸️",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15063",
-            "published_at": "2026-12-15T11:30:01+00:00"
-        },
-        {
-            "id": "gorkyparkmsk/15060",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Празднуем День чая на льду: согреваемся в кафе «Воскресенье» на катке ☕",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15060",
-            "published_at": "2026-12-15T07:33:11+00:00"
+            "url": "https://t.me/gorkyparkmsk/15068",
+            "published_at": "2026-12-16T14:00:24+00:00"
         },
         {
             "id": "mos_speaker/51",
@@ -44,24 +26,6 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/51",
             "published_at": "2026-12-15T07:19:35+00:00"
-        },
-        {
-            "id": "gorkyparkmsk/15059",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Вечер понедельника: время планировать, чем заняться на этой неделе.",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15059",
-            "published_at": "2026-12-14T16:01:40+00:00"
-        },
-        {
-            "id": "gorkyparkmsk/15052",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Хотите забрать с собой подарок, связанный с парком?",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15052",
-            "published_at": "2026-12-14T09:03:04+00:00"
         },
         {
             "id": "mos_speaker/50",
@@ -91,8 +55,8 @@
             "published_at": "2026-12-10T15:39:35+00:00"
         }
     ],
-    "checked_at": "2026-12-16T08:05:43+00:00",
-    "updated_at": "2026-12-16T08:05:43+00:00",
+    "checked_at": "2026-12-16T18:59:22+00:00",
+    "updated_at": "2026-12-16T18:59:22+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
