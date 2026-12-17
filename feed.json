@@ -1,6 +1,24 @@
 {
     "items": [
         {
+            "id": "mos_speaker/52",
+            "type": "КЛУБ",
+            "title": "Для меня голос прежде всего должен доставить мысль человеку.",
+            "source": "Московский спикер",
+            "channel": "mos_speaker",
+            "url": "https://t.me/mos_speaker/52",
+            "published_at": "2026-12-17T15:39:35+00:00"
+        },
+        {
+            "id": "gorkyparkmsk/15090",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Смотрим на «Театральный каток» вашими глазами в любимой рубрике ⛸️",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15090",
+            "published_at": "2026-12-17T14:33:30+00:00"
+        },
+        {
             "id": "gorkyparkmsk/15089",
             "type": "ПАРК ГОРЬКОГО",
             "title": "Зима в парке продолжается: экскурсии, мастер-классы, события на катке и новогодние елки.",
@@ -17,15 +35,6 @@
             "channel": "gorkyparkmsk",
             "url": "https://t.me/gorkyparkmsk/15087",
             "published_at": "2026-12-16T16:01:07+00:00"
-        },
-        {
-            "id": "gorkyparkmsk/15068",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Новогоднее настроение: в каждом уголке Парка Горького и Музеона 🎁",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15068",
-            "published_at": "2026-12-16T14:00:24+00:00"
         },
         {
             "id": "mos_speaker/51",
@@ -53,19 +62,10 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/49",
             "published_at": "2026-12-12T09:14:35+00:00"
-        },
-        {
-            "id": "mos_speaker/48",
-            "type": "КЛУБ",
-            "title": "В подготовке мне важно место для чужого вопроса.",
-            "source": "Московский спикер",
-            "channel": "mos_speaker",
-            "url": "https://t.me/mos_speaker/48",
-            "published_at": "2026-12-10T15:39:35+00:00"
         }
     ],
-    "checked_at": "2026-12-17T14:29:14+00:00",
-    "updated_at": "2026-12-17T14:29:14+00:00",
+    "checked_at": "2026-12-17T19:24:22+00:00",
+    "updated_at": "2026-12-17T19:24:22+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
