@@ -1,6 +1,33 @@
 {
     "items": [
         {
+            "id": "gorkyparkmsk/15120",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Новый год уже на следующей неделе: определились, как будете праздновать?",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15120",
+            "published_at": "2026-12-21T13:40:22+00:00"
+        },
+        {
+            "id": "mos_speaker/55",
+            "type": "КЛУБ",
+            "title": "Мне важно, чтобы речь оставалась обращением к людям.",
+            "source": "Московский спикер",
+            "channel": "mos_speaker",
+            "url": "https://t.me/mos_speaker/55",
+            "published_at": "2026-12-21T11:29:35+00:00"
+        },
+        {
+            "id": "gorkyparkmsk/15118",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Актер Тимофей Кочнев приглашает вас на «Театральный каток» ⛸️",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15118",
+            "published_at": "2026-12-21T11:15:18+00:00"
+        },
+        {
             "id": "mos_speaker/54",
             "type": "КЛУБ",
             "title": "Пауза для меня имеет чётку задачу: дать человеку закончить мысль вслед за спикером.",
@@ -55,15 +82,6 @@
             "published_at": "2026-12-18T10:10:30+00:00"
         },
         {
-            "id": "gorkyparkmsk/15099",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Мы: с полезным постом: собрали в карточках все льготы на покупку билетов на «Театральный каток» ⛸️",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15099",
-            "published_at": "2026-12-18T07:04:10+00:00"
-        },
-        {
             "id": "mos_speaker/52",
             "type": "КЛУБ",
             "title": "Для меня голос прежде всего должен доставить мысль человеку.",
@@ -71,15 +89,6 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/52",
             "published_at": "2026-12-17T15:39:35+00:00"
-        },
-        {
-            "id": "gorkyparkmsk/15090",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Смотрим на «Театральный каток» вашими глазами в любимой рубрике ⛸️",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15090",
-            "published_at": "2026-12-17T14:33:30+00:00"
         },
         {
             "id": "mos_speaker/51",
@@ -91,8 +100,8 @@
             "published_at": "2026-12-15T07:19:35+00:00"
         }
     ],
-    "checked_at": "2026-12-21T09:47:00+00:00",
-    "updated_at": "2026-12-21T09:47:00+00:00",
+    "checked_at": "2026-12-21T19:31:39+00:00",
+    "updated_at": "2026-12-21T19:31:39+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
