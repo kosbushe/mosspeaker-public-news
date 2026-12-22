@@ -1,6 +1,15 @@
 {
     "items": [
         {
+            "id": "mos_speaker/56",
+            "type": "КЛУБ",
+            "title": "Я бы начинал работу с жестами с действия, которое вы хотите объяснить.",
+            "source": "Московский спикер",
+            "channel": "mos_speaker",
+            "url": "https://t.me/mos_speaker/56",
+            "published_at": "2026-12-22T07:19:35+00:00"
+        },
+        {
             "id": "gorkyparkmsk/15120",
             "type": "ПАРК ГОРЬКОГО",
             "title": "Новый год уже на следующей неделе: определились, как будете праздновать?",
@@ -73,15 +82,6 @@
             "published_at": "2026-12-19T09:00:39+00:00"
         },
         {
-            "id": "gorkyparkmsk/15101",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Нашли для вас сладкий повод выйти на прогулку 🍦❄️",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15101",
-            "published_at": "2026-12-18T10:10:30+00:00"
-        },
-        {
             "id": "mos_speaker/52",
             "type": "КЛУБ",
             "title": "Для меня голос прежде всего должен доставить мысль человеку.",
@@ -89,19 +89,10 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/52",
             "published_at": "2026-12-17T15:39:35+00:00"
-        },
-        {
-            "id": "mos_speaker/51",
-            "type": "КЛУБ",
-            "title": "Начало я предлагаю репетировать отдельно.",
-            "source": "Московский спикер",
-            "channel": "mos_speaker",
-            "url": "https://t.me/mos_speaker/51",
-            "published_at": "2026-12-15T07:19:35+00:00"
         }
     ],
-    "checked_at": "2026-12-22T01:54:40+00:00",
-    "updated_at": "2026-12-22T01:54:40+00:00",
+    "checked_at": "2026-12-22T08:04:37+00:00",
+    "updated_at": "2026-12-22T08:04:37+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
