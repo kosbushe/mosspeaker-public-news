@@ -1,6 +1,15 @@
 {
     "items": [
         {
+            "id": "mos_speaker/60",
+            "type": "КЛУБ",
+            "title": "Я предлагаю в ответе сначала дать человеку то, о чём он спросил.",
+            "source": "Московский спикер",
+            "channel": "mos_speaker",
+            "url": "https://t.me/mos_speaker/60",
+            "published_at": "2026-12-27T16:09:35+00:00"
+        },
+        {
             "id": "gorkyparkmsk/15154",
             "type": "ПАРК ГОРЬКОГО",
             "title": "Теперь вам придется дать слово пацана: пообещать, что придете на «Театральный каток» ⛸️",
@@ -89,19 +98,10 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/55",
             "published_at": "2026-12-21T11:29:35+00:00"
-        },
-        {
-            "id": "mos_speaker/54",
-            "type": "КЛУБ",
-            "title": "Пауза для меня имеет чётку задачу: дать человеку закончить мысль вслед за спикером.",
-            "source": "Московский спикер",
-            "channel": "mos_speaker",
-            "url": "https://t.me/mos_speaker/54",
-            "published_at": "2026-12-20T16:09:35+00:00"
         }
     ],
-    "checked_at": "2026-12-27T08:59:05+00:00",
-    "updated_at": "2026-12-27T08:59:05+00:00",
+    "checked_at": "2026-12-27T16:21:42+00:00",
+    "updated_at": "2026-12-27T16:21:42+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
