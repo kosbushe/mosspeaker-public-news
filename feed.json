@@ -1,6 +1,51 @@
 {
     "items": [
         {
+            "id": "gorkyparkmsk/15165",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Главное, чтобы костюмчик сидел! 🎭",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15165",
+            "published_at": "2026-12-28T15:02:56+00:00"
+        },
+        {
+            "id": "gorkyparkmsk/15163",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Делимся новогодним расписанием: рассказываем, как будет работать «Театральный каток» 31 декабря и 1 января ❄️ 31 декабря посетителей ждут три ледовых сеанса:…",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15163",
+            "published_at": "2026-12-28T13:02:34+00:00"
+        },
+        {
+            "id": "gorkyparkmsk/15162",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Делимся новогодним расписанием: рассказываем, как будет работать «Театральный каток» 31 декабря и 1 января ❄️",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15162",
+            "published_at": "2026-12-28T12:15:17+00:00"
+        },
+        {
+            "id": "gorkyparkmsk/15161",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "В новогоднюю ночь можно быть кем угодно: для этого придумайте образ и распишите свою театральную маску 🎭",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15161",
+            "published_at": "2026-12-28T11:50:17+00:00"
+        },
+        {
+            "id": "mos_speaker/61",
+            "type": "КЛУБ",
+            "title": "Для меня сложный вопрос полезно сначала сделать конкретным.",
+            "source": "Московский спикер",
+            "channel": "mos_speaker",
+            "url": "https://t.me/mos_speaker/61",
+            "published_at": "2026-12-28T08:39:35+00:00"
+        },
+        {
             "id": "gorkyparkmsk/15160",
             "type": "ПАРК ГОРЬКОГО",
             "title": "Этим вечером на лед вышли наши друзья: театр «Трикстер»!",
@@ -19,15 +64,6 @@
             "published_at": "2026-12-27T17:30:01+00:00"
         },
         {
-            "id": "gorkyparkmsk/15157",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "У «Театрального катка»: театральные гости 🎭",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15157",
-            "published_at": "2026-12-27T17:25:01+00:00"
-        },
-        {
             "id": "mos_speaker/60",
             "type": "КЛУБ",
             "title": "Я предлагаю в ответе сначала дать человеку то, о чём он спросил.",
@@ -37,15 +73,6 @@
             "published_at": "2026-12-27T16:09:35+00:00"
         },
         {
-            "id": "gorkyparkmsk/15154",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Теперь вам придется дать слово пацана: пообещать, что придете на «Театральный каток» ⛸️",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15154",
-            "published_at": "2026-12-26T14:15:18+00:00"
-        },
-        {
             "id": "mos_speaker/59",
             "type": "КЛУБ",
             "title": "Мне важно, чтобы в разговоре у чужой мысли было место.",
@@ -53,24 +80,6 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/59",
             "published_at": "2026-12-26T09:14:35+00:00"
-        },
-        {
-            "id": "gorkyparkmsk/15151",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "В предновогодние дни особенно хочется делиться теплыми историями.",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15151",
-            "published_at": "2026-12-25T14:34:40+00:00"
-        },
-        {
-            "id": "gorkyparkmsk/15150",
-            "type": "ПАРК ГОРЬКОГО",
-            "title": "Дайджест ближайшей недели в Парке Горького 🎄",
-            "source": "Парк Горького",
-            "channel": "gorkyparkmsk",
-            "url": "https://t.me/gorkyparkmsk/15150",
-            "published_at": "2026-12-25T10:05:03+00:00"
         },
         {
             "id": "mos_speaker/58",
@@ -89,19 +98,10 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/56",
             "published_at": "2026-12-22T07:19:35+00:00"
-        },
-        {
-            "id": "mos_speaker/55",
-            "type": "КЛУБ",
-            "title": "Мне важно, чтобы речь оставалась обращением к людям.",
-            "source": "Московский спикер",
-            "channel": "mos_speaker",
-            "url": "https://t.me/mos_speaker/55",
-            "published_at": "2026-12-21T11:29:35+00:00"
         }
     ],
-    "checked_at": "2026-12-28T06:56:14+00:00",
-    "updated_at": "2026-12-28T06:56:14+00:00",
+    "checked_at": "2026-12-28T17:56:05+00:00",
+    "updated_at": "2026-12-28T17:56:05+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
