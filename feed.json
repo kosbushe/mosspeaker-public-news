@@ -1,6 +1,15 @@
 {
     "items": [
         {
+            "id": "gorkyparkmsk/15202",
+            "type": "ПАРК ГОРЬКОГО",
+            "title": "Пора менять домашние тапочки на коньки!",
+            "source": "Парк Горького",
+            "channel": "gorkyparkmsk",
+            "url": "https://t.me/gorkyparkmsk/15202",
+            "published_at": "2027-01-02T09:03:35+00:00"
+        },
+        {
             "id": "gorkyparkmsk/15184",
             "type": "ПАРК ГОРЬКОГО",
             "title": "С Новым годом, дорогие!🎄",
@@ -53,19 +62,10 @@
             "channel": "mos_speaker",
             "url": "https://t.me/mos_speaker/60",
             "published_at": "2026-12-27T16:09:35+00:00"
-        },
-        {
-            "id": "mos_speaker/59",
-            "type": "КЛУБ",
-            "title": "Мне важно, чтобы в разговоре у чужой мысли было место.",
-            "source": "Московский спикер",
-            "channel": "mos_speaker",
-            "url": "https://t.me/mos_speaker/59",
-            "published_at": "2026-12-26T09:14:35+00:00"
         }
     ],
-    "checked_at": "2027-01-02T03:32:36+00:00",
-    "updated_at": "2027-01-02T03:32:36+00:00",
+    "checked_at": "2027-01-02T10:54:26+00:00",
+    "updated_at": "2027-01-02T10:54:26+00:00",
     "sources": [
         {
             "channel": "mos_speaker",
